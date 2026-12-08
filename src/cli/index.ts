@@ -60,7 +60,7 @@ hooks:
     - npm run build
   deploy:
     - git add content/ .mdflow-state.json
-    - git commit -m "content: sync published notes via mdflow"
+    - 'git commit -m "content: sync published notes via mdflow"'
     - git push
 `
 
